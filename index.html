@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+	<meta name="viewport" content=
+	"width=device-width,initial-scale=1.0">
+<title>FLAMES Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>F-L-A-M-E-S Calculator</h1>
+
+<div class="container">
+
+<div class="person">
+<img id="p1" src="boy.png">
+<input type="text" id="name1" placeholder="Boy Name">
+</div>
+
+<div class="person">
+<img id="p2" src="girl.png">
+<input type="text" id="name2" placeholder="Girl Name">
+</div>
+
+</div>
+
+<button onclick="calculate()">Check Relationship</button>
+
+<div id="result">
+<h2 id="symbol"></h2>
+<p id="text"></p>
+</div>
+<div class="percentage-box">
+    <p id="percentText"></p>
+    <div class="progress">
+        <div id="progressBar"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
